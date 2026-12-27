@@ -1,3 +1,5 @@
+当前版本需要 Canary 1202_37 或更新版本，插件 API 3。
+
 # Tatsukini-Neon-LiangWen-Status
 
 NEON//SCOPE 插件：仿桌面挂件的 DeepSeek **峰谷价 / 余额状态徽章**。在舞台里放一个模块，显示
@@ -25,7 +27,7 @@ NEON//SCOPE 插件：仿桌面挂件的 DeepSeek **峰谷价 / 余额状态徽�
 Tatsukini/Tatsukini-Neon-LiangWen-Status
 ```
 
-安装并启用后，模块库里会出现「梁文 状态徽章」，拖到舞台即可。需要 **NEON//SCOPE 1117_2 及以上**
+安装并启用后，模块库里会出现「梁文 状态徽章」，拖到舞台即可。需要 **NEON//SCOPE Canary API 3（1202_37 起）**
 （提供 `context.settings` / `context.net.fetch` / `context.assets` 等插件 API）。
 
 ## 设置
