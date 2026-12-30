@@ -1,4 +1,4 @@
-// NEON//SCOPE plugin: 梁文 峰谷/DeepSeek 状态徽章 (apiVersion 1)
+// NEON//SCOPE plugin: 梁文 峰谷/DeepSeek 状态徽章 (apiVersion 3)
 // 完全仿照桌面挂件：五段式布局 + 实时余额 + 峰谷状态字。
 // 联网查询 DeepSeek /user/balance（context.net.fetch，CORS 失败自动走本机代理）；
 // 敏感项 API Key / Base URL / 轮询 / 超时放在 context.settings（只存本机、不写入 .NEON 工程存档），
